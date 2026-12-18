@@ -1,0 +1,9 @@
+[project]
+name = "edtech-course-reranker"
+version = "0.1.0"
+description = "A typed Python service for deadline-aware course search reranking"
+requires-python = ">=3.10"
+dependencies = ["openai>=1.0"]
+
+[project.optional-dependencies]
+test = ["pytest>=7"]
